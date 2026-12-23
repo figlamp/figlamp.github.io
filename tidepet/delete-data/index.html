@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to delete your Cobito data</title>
+<meta name="description" content="Cobito has no accounts and keeps your data on your phone. Here's how to delete it, and how to ask us to delete what our service providers hold.">
+<link rel="icon" href="../img/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Facts from docs/design/blueprint/09-policy-qa.md §2.1, §2.2, §2.6, §2.7 and the approved privacy policy (§3.1),
+     and the in-app words from app-main/src/i18n/messages/en.json (settings.row_data.label, settings_data.*,
+     sheet.delete.*). If any of those change, change this page with them. -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="../"><picture><source srcset="../img/wordmark-dark.svg" media="(prefers-color-scheme: dark)"><img src="../img/wordmark.svg" width="136" height="49" alt="Cobito home"></picture></a>
+</header>
+
+<main id="main">
+<h1>How to delete your Cobito data</h1>
+<p>Cobito has no accounts. Everything you log or earn in the app (your drinks, daily goal, cup sizes, tiny wins, days together, the name you give Tuck, shelf items, reminders and settings) is saved only in the app's private storage on your phone. We never receive it.</p>
+
+<h2>Delete everything on your phone</h2>
+<ol class="steps">
+<li>Open Cobito and go to <span class="ui">Settings</span>.</li>
+<li>Tap <span class="ui">Data &amp; privacy</span>.</li>
+<li>Tap <span class="ui">Delete all data</span>, then confirm twice: <span class="ui">Delete all data?</span> and <span class="ui">Delete everything?</span></li>
+</ol>
+<p>This removes everything Cobito has saved on your phone. Reminders and widgets stop, and the app starts fresh, like a new install. It can't be undone, so export a backup file first if you might want your logs back.</p>
+<p>Premium isn't affected. It belongs to your Google account and stays on. Deleting data doesn't cancel a subscription; see <a href="../support/">Support</a> for how to cancel in Google Play.</p>
+
+<h2>Or uninstall the app</h2>
+<p>Uninstalling Cobito also removes everything it saved on your phone, apart from backup files you exported and Android's backup (both below). Uninstalling doesn't cancel a subscription.</p>
+
+<h2>Backup files you exported</h2>
+<p>In <span class="ui">Settings &gt; Data &amp; privacy &gt; Export backup file</span>, Cobito can save all your logs, including your full history, in one file that you keep. It's a JSON file named like <code>tidepet-backup-2026-12-24.json</code>, saved wherever you chose. We only see it if you send it to us.</p>
+<p>Backup files aren't encrypted, and deleting data in the app doesn't touch them. To remove one, delete the file from wherever you saved it, for example your phone's Files app or your cloud storage.</p>
+
+<h2>Android's own backup</h2>
+<p>If backup is turned on in your phone's settings, Android may include Cobito's data in your phone's backup to your Google account. Google runs that backup, and we can't access it. After you delete your data, Android replaces its backup on its next run. You can turn backup off, or manage it, in your phone's settings.</p>
+
+<h2>Data our service providers hold</h2>
+<p>A few things can leave your phone, and none of them includes how much you drink or anything you type:</p>
+<ul>
+<li><strong>Usage stats and crash reports</strong>, only if you chose to share them. Usage stats are kept up to 12 months and crash reports up to 90 days, then deleted automatically.</li>
+<li><strong>Purchase records</strong>, if you bought Premium or an item. They're kept while you have Premium, then up to 3 years after your last purchase or renewal, unless the law requires us to keep them longer.</li>
+<li><strong>Emails you send us</strong>, kept up to 2 years after our last message.</li>
+</ul>
+<p>To have these deleted sooner:</p>
+<ol class="steps">
+<li>In Cobito, go to <span class="ui">Settings &gt; Data &amp; privacy</span>.</li>
+<li>Tap <span class="ui">Ask us to delete data we hold</span>. It opens your email app with your Support ID and the purchase service's ID already filled in.</li>
+<li>Send the email.</li>
+</ol>
+<p>Or email <a href="mailto:figlamp.studio@gmail.com">figlamp.studio@gmail.com</a> with your <strong>Support ID</strong>, a random code for your install that you'll find in <span class="ui">Settings &gt; Data &amp; privacy</span>. It doesn't contain your name or email. For purchase records, your Google Play order number (it starts with "GPA.") also works. We answer within 30 days.</p>
+<div class="callout">
+<p><strong>Do this before you delete all data.</strong> Deleting all data gives your install a new Support ID, and without the old one we may not be able to find anything, because we don't know who you are.</p>
+</div>
+
+<!-- v1.1, confirm before launch: invites. Level 1 invite links (app-main/src/domain/invite/invite.ts) carry no code and
+     create no server record, so nothing is said on the page yet. Publish this paragraph only if a v1.1 invite level
+     keeps a server-side record, and only after the privacy policy (Part 9 §2.2, §3.1) lists it:
+<h2>Invite links</h2>
+<p>If you invited a friend with an invite link, we may keep a record of that invite so the app can count it. To have it removed, email <a href="mailto:figlamp.studio@gmail.com">figlamp.studio@gmail.com</a> with your Support ID.</p>
+-->
+
+<p>More detail is in our <a href="../privacy/">Privacy Policy</a>.</p>
+</main>
+
+<footer class="site-footer">
+<nav aria-label="Site">
+<ul>
+<li><a href="../">Home</a></li>
+<li><a href="../privacy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms of Use</a></li>
+<li><a href="../premium-terms/">Premium Terms</a></li>
+<li><a href="../support/">Support</a></li>
+<li><a href="./">Delete your data</a></li>
+</ul>
+</nav>
+<p>Contact: <a href="mailto:figlamp.studio@gmail.com">figlamp.studio@gmail.com</a></p>
+</footer>
+</body>
+</html>
