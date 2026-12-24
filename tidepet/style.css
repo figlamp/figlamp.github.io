@@ -53,10 +53,29 @@ footer { border-top: 2px solid var(--line); font-size: 0.95rem; color: var(--ink
 .skip { position: absolute; left: -999px; top: 0.5rem; background: var(--card); color: var(--ink); padding: 0.5rem 0.9rem; border-radius: 12px; z-index: 10; }
 .skip:focus { left: 0.5rem; }
 
-/* Header: the wordmark, home link */
-.site-header { max-width: 64rem; margin: 0 auto; padding: 1rem 1.25rem 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-.site-header .brand { display: inline-flex; line-height: 0; }
+/* Header: the wordmark (home link) and the main nav as sticker pills; the current page is the filled pill.
+   Sticky, on the page colour, with a soft rule once content passes under it. No scripts: on a phone the pills sit in a
+   row under the wordmark and scroll sideways if they ever don't fit. */
+.site-header { position: sticky; top: 0; z-index: 5; max-width: 64rem; margin: 0 auto; padding: 0.75rem 1.25rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem;
+  background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 2px solid transparent; }
+@supports (animation-timeline: scroll()) {
+  .site-header { animation: header-rule linear both; animation-timeline: scroll(); animation-range: 0 48px; }
+  @keyframes header-rule { to { border-bottom-color: var(--line); } }
+}
+.site-header .brand { display: inline-flex; line-height: 0; border-radius: 12px; }
 .site-header .brand img { width: 118px; height: auto; }
+.site-nav { display: flex; gap: 0.5rem; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 6px; margin: 0 -2px -6px; }
+.site-nav::-webkit-scrollbar { display: none; }
+.site-nav a { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0.35rem 1rem; border: 2px solid transparent; border-radius: 999px;
+  font-family: var(--font-display); font-weight: 700; font-size: 1.02rem; color: var(--ink); text-decoration: none; transition: background 0.12s ease, border-color 0.12s ease, transform 0.08s ease, box-shadow 0.08s ease; }
+.site-nav a:hover { background: var(--card); border-color: var(--line); color: var(--ink); }
+.site-nav a[aria-current="page"] { background: var(--sand); border-color: var(--ink); box-shadow: 0 3px 0 var(--sticker); }
+.site-nav a:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--sticker); }
+@media (max-width: 559px) {
+  .site-nav { width: 100%; }
+  .site-nav a { padding: 0.3rem 0.85rem; font-size: 0.98rem; }
+}
+@media (prefers-reduced-motion: reduce) { .site-nav a { transition: none; } }
 .wordmark-dark { display: none; }
 
 /* Buttons: soft sticker look (ink outline, solid offset shadow, like the app's FlatPressable) */
@@ -142,6 +161,7 @@ main.wide { max-width: 64rem; }
     --teal: #46CDBE; --teal-press: #64D4C6; --on-teal: #2D2A4A; --sticker: #090D17; --focus: #B7B0FF; --notice: #3B331F;
   }
   .btn, .card, .scene, .frame, .promise, .callout { border-color: #BEBADC; }
+  .site-nav a[aria-current="page"] { background: #3B331F; border-color: #BEBADC; }
   .btn-light { background: var(--card); color: var(--ink); }
   .btn-light:hover { background: #29345A; color: var(--ink); }
   .scene { background: linear-gradient(180deg, #2B3C6B 0%, #5A6FA8 30%, #F3C9A6 58%, #6FCFC2 64%, #2FA79B 76%, #17675F 100%); }

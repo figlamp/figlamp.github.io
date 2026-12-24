@@ -1,46 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Figlamp — Indie Android Apps</title>
-  <style>
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      max-width: 640px;
-      margin: 60px auto;
-      padding: 0 20px;
-      color: #222;
-      line-height: 1.6;
-    }
-    h1 { margin-bottom: 0.2em; }
-    h2 { margin-top: 2em; font-size: 1.15em; }
-    .sub { color: #555; margin-top: 0; }
-    .links { margin-top: 24px; }
-    .links a { color: #0b57d0; text-decoration: none; margin-right: 16px; }
-    .links a:hover { text-decoration: underline; }
-    footer {
-      margin-top: 48px;
-      padding-top: 16px;
-      border-top: 1px solid #eee;
-      font-size: 0.9em;
-      color: #666;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Figlamp: small, gentle Android apps</title>
+<meta name="description" content="Figlamp is a small independent studio making gentle Android apps, starting with Cobito, a tiny self-care companion.">
+<link rel="icon" href="/tidepet/img/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="stylesheet" href="/tidepet/style.css">
+<style>
+.studio-mark { font-family: var(--font-display); font-weight: 700; font-size: 1.6rem; color: var(--ink); text-decoration: none; line-height: 1; padding: 0.3rem 0; }
+.app-card { display: grid; grid-template-columns: 96px 1fr; gap: 1.1rem; align-items: center; margin: 1.5rem 0; }
+.app-card .art { width: 96px; height: 96px; border-radius: 24px; border: 2px solid var(--ink); display: grid; place-items: center; background: linear-gradient(180deg, var(--sky), #FFF1DC 58%, var(--sea) 72%, var(--sea-deep)); }
+.app-card .art img { width: 70px; height: auto; }
+.app-card h2 { margin: 0 0 0.25rem; }
+.app-card p { margin: 0 0 0.8rem; }
+</style>
 </head>
 <body>
-  <h1>Figlamp</h1>
-  <p class="sub">Independent Android app studio crafting clean, useful mobile experiences.</p>
-  <p>For app support or inquiries, contact us at <a href="mailto:figlamp.studio@gmail.com">figlamp.studio@gmail.com</a>.</p>
-  <h2>Our apps</h2>
-  <p><a href="tidepet/"><strong>Cobito</strong></a>: a tiny self-care companion for Android. One tap logs a drink and brings the tide in for shy little Tuck.</p>
-  <div class="links">
-    <a href="tidepet/privacy/">Privacy Policy</a>
-    <a href="tidepet/terms/">Terms of Use</a>
-    <a href="tidepet/premium-terms/">Premium Terms</a>
-    <a href="tidepet/support/">Support</a>
-    <a href="tidepet/delete-data/">Delete your data</a>
-  </div>
-  <footer>&copy; 2026 Figlamp. All rights reserved.</footer>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="studio-mark" href="/">Figlamp</a>
+<nav class="site-nav" aria-label="Main">
+<a href="/" aria-current="page">Home</a>
+<a href="/tidepet/">Cobito</a>
+<a href="/tidepet/support/">Support</a>
+<a href="/tidepet/privacy/">Privacy</a>
+</nav>
+</header>
+<main id="main">
+<h1>Small, gentle apps for Android</h1>
+<p>Figlamp is a small independent studio. We make calm, friendly apps that are kind to your time and your data.</p>
+<section class="card app-card" aria-labelledby="cobito-title">
+<div class="art"><img src="/tidepet/img/tuck.svg" alt="" width="70" height="90"></div>
+<div>
+<h2 id="cobito-title">Cobito</h2>
+<p>A tiny self-care companion. One tap logs a drink and brings the tide in for shy little Tuck. Tiny wins count too.</p>
+<a class="btn" href="/tidepet/">Meet Cobito</a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<nav aria-label="Cobito">
+<ul>
+<li><a href="/tidepet/privacy/">Privacy Policy</a></li>
+<li><a href="/tidepet/terms/">Terms of Use</a></li>
+<li><a href="/tidepet/premium-terms/">Premium Terms</a></li>
+<li><a href="/tidepet/support/">Support</a></li>
+<li><a href="/tidepet/delete-data/">Delete your data</a></li>
+</ul>
+</nav>
+<p>Contact: <a href="mailto:figlamp.studio@gmail.com">figlamp.studio@gmail.com</a></p>
+<p class="small">&copy; 2026 Figlamp.</p>
+</footer>
 </body>
 </html>
