@@ -144,6 +144,8 @@ main.wide { max-width: 64rem; }
 .site-footer { max-width: 64rem; }
 .site-footer nav ul { list-style: none; margin: 0.5rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; }
 .site-footer a { display: inline-block; padding: 0.35rem 0; }
+.made-by a { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--ink-2); text-decoration: none; font-size: 0.95rem; }
+.made-by img { width: 98px; height: auto; display: block; }
 
 @media (min-width: 640px) {
   .features { grid-template-columns: 1fr 1fr; }
