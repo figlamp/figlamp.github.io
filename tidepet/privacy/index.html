@@ -21,16 +21,17 @@
 </header>
 <main id="main">
 <h1>Cobito Privacy Policy</h1>
-<p>Effective date: 25 December 2026</p>
+<p>Effective date: 27 December 2026</p>
 <p>Earlier versions: <a href="archive/">https://figlamp.github.io/tidepet/privacy/archive/</a></p>
 <h2>The short version</h2>
 <ul>
 <li>Everything you log in Cobito (your drinks, daily goal, tiny wins, the name you give Tuck and all the rest) stays on your phone. We never receive it.</li>
-<li>There's no account and there are no ads. We don't sell your personal information or share it for advertising.</li>
+<li>There's no sign-in and there are no ads. We don't sell your personal information or share it for advertising.</li>
 <li>If you allow it, Cobito uses your phone's approximate location so its sky and weather match yours: real sunrise and sunset, moonrise and moonset, and the real weather. For the weather it's sent, rounded to about 10 km, to the Norwegian weather service MET Norway. It's never sent to us. You can say no, or turn it off any time; then the sky uses your time zone and shows no weather.</li>
 <li>The app can send us usage stats and crash reports so we can fix and improve it, but only if you choose to share them. They never include how much you drink or anything you type. You can turn them off at any time in Settings &gt; Data &amp; privacy.</li>
+<li>If you turn on Water buddy, the buddies you pair with see whether you reached high tide today, and the cheers you send them. Their app also receives roughly when your day starts and when you last updated, and never shows them (section 3.8).</li>
 <li>If you buy Premium, Google Play takes the payment, and our purchase service, RevenueCat, keeps a record so Premium works and can be restored.</li>
-<li>You can delete everything on your phone from inside the app, and you can ask us to delete what our service providers hold by emailing us your Support ID.</li>
+<li>You can delete everything on your phone from inside the app, turn off Water buddy to delete it from our server, and you can ask us to delete what our service providers hold by emailing us your Support ID.</li>
 </ul>
 <h2>1. Who we are</h2>
 <p>Cobito is made by Figlamp ("we", "us"). We decide how the personal information described here is used (in European law, we are the "controller").</p>
@@ -73,6 +74,14 @@
 <h3>3.7 Our email list and testing the app before launch</h3>
 <p>Email list: if you sign up on our website, our email list provider keeps your email address, whether you use Android or iPhone, and any optional answers you give (such as your favorite tiny win), and sends our emails. We use it only to send the updates you asked for. Every email has an unsubscribe link, and we've turned off open and click tracking where our email list provider allows it.</p>
 <p>Testing before launch: if you sign up to test Cobito, our form provider collects the Google account email that Google Play needs to let you into the test, your first name if you give it, your phone model and Android version, your country, the units you use and how you heard about us. We give that email address to Google Play to add you as a tester. We delete the sign-up details within 60 days after launch. Our surveys don't ask for your name or email.</p>
+<h3 id="water-buddy">3.8 Water buddy (only if you turn it on)</h3>
+<p>Water buddy lets you pair with people you know, using a code you share with them, and see whether each of you reached high tide today. It's off until you turn it on.</p>
+<p>What: a random ID that Google Firebase creates for your install of the app (not an account: no email, name or password); the pair codes you make or enter; for each day you reach high tide, a marker that shows "high tide" to your buddies until your next day starts (which lets their app work out roughly when your day starts); the time of each update; when you last used Water buddy; the cheers you send (one of a fixed set of stickers, never typed), kept until your buddy's app collects them, and for 7 days at most; a count of the cheers you sent in the last day, to apply the daily limit; Tuck's current look (the codes of the items Tuck wears), so Tuck can visit your buddies; and, only if you turn on buddy messages, a push token from Google so we can send them.</p>
+<p>Never: how much you drink, your goal, the name you give Tuck, names you give your buddies (they stay on your phone), anything you type, or anything else you log. We never record who opened a cheer or when.</p>
+<p>Who sees it: your buddies' apps receive your random ID, the high-tide marker, the times of your updates, the cheers you send them and Tuck's look. They show only "high tide" or "not yet" for today, the cheers, and Tuck's look during a visit. If Tuck wears Premium items, your buddies can see them. Whether you want buddy messages, your push token, your cheer count and when you last used Water buddy are never shared with your buddies. No one can find you: pairing needs a code you share.</p>
+<p>Who processes it for us: Google (Firebase: data stored in the EU, in Belgium and the Netherlands; sign-in runs on Google's global servers, and buddy messages are delivered by Google's Firebase Cloud Messaging, including the ones our helper sends); and our small helper server on Oracle Cloud (Mumbai, India), which sends buddy messages, deletes expired data, and keeps a 48-hour list of messages sent (pair code and a scrambled recipient key) so nobody gets a message twice.</p>
+<p>How long: codes up to 24 hours; cheers until collected, and 7 days at most. Everything else until you turn off Water buddy, or about 60 days after you last use it (for example, after you uninstall). Turning it off deletes your pair data at once; the random ID is deleted at once or, if that step fails, within about 60 days.</p>
+<p>Your choice: turning it on is your consent, given after the screen that says what is shared. You can mute cheers and visits from any buddy; they aren't told. Turn Water buddy off in Water buddy, or with Delete all data; either deletes it from our server. If you uninstalled, it deletes itself within about 60 days, or you can email us (see <a href="../support/#water-buddy">Delete Water buddy data</a>).</p>
 <h2>4. Our legal bases (EU, EEA and UK)</h2>
 <table>
 <thead><tr><th>What we do</th><th>Legal basis</th></tr></thead>
@@ -80,6 +89,7 @@
 <tr><td>Provide Premium, restore purchases, handle billing problems and refunds</td><td>Performing our contract with you</td></tr>
 <tr><td>Counting purchases in totals (how many, which plan, which countries, which Premium screen)</td><td>Our legitimate interest in knowing which parts of the app lead people to buy, using only purchase records and never your usage stats</td></tr>
 <tr><td>Usage stats and crash reports</td><td>Your consent, which you can withdraw at any time</td></tr>
+<tr><td>Water buddy</td><td>Your explicit consent, which you give by turning Water buddy on after reading what it shares, and withdraw by turning it off (a high-tide status can be health-related data)</td></tr>
 <tr><td>Answering your emails</td><td>Our legitimate interest in helping you (and our contract, if it's about Premium)</td></tr>
 <tr><td>Our email list</td><td>Your consent; unsubscribe at any time</td></tr>
 <tr><td>Running a test you asked to join, and its surveys</td><td>Our legitimate interest in testing the app with the people who asked to test it</td></tr>
@@ -94,6 +104,8 @@
 <li>PostHog, Inc. (data stored in the EU): usage stats.</li>
 <li>Functional Software, Inc., which runs Sentry (data stored in the EU): crash reports.</li>
 <li>Our email list provider: our email list. Our form provider: tester sign-up and survey forms.</li>
+<li>Google LLC and Google Ireland (Firebase Authentication, Cloud Firestore, Cloud Messaging): Water buddy.</li>
+<li>Oracle (Oracle Cloud Infrastructure, Mumbai, India): our Water buddy helper server.</li>
 </ul>
 <p>Our support mailbox is a free Google account, which Google runs under its own terms and privacy policy.</p>
 <p>Google runs Google Play, payments and Android backup as an independent company under its own privacy policy.</p>
@@ -101,7 +113,7 @@
 <p>We may also disclose information if the law requires it, to protect someone's safety, or to defend legal claims. If Cobito is sold or transferred, the new owner must keep the promises in this policy or tell you before changing them.</p>
 <p>We don't sell personal information, we don't share it for targeted ("cross-context behavioral") advertising, and we don't use ad networks or data brokers.</p>
 <h2>6. International transfers</h2>
-<p>PostHog and Sentry store data in the EU, but their staff in the United States may access it to provide support. RevenueCat stores data in the United States. When personal information leaves the EU, EEA or UK, we rely on the European Commission's Standard Contractual Clauses (with the UK addendum) and, where a provider is certified, the EU-U.S. Data Privacy Framework and its UK extension. Email us for a copy of these safeguards.</p>
+<p>PostHog and Sentry store data in the EU, but their staff in the United States may access it to provide support. RevenueCat stores data in the United States. For Water buddy, Firebase sign-in and Cloud Messaging run on Google's global servers, and our helper server is in India (Oracle). When personal information leaves the EU, EEA or UK, we rely on the European Commission's Standard Contractual Clauses (with the UK addendum) and, where a provider is certified, the EU-U.S. Data Privacy Framework and its UK extension. Email us for a copy of these safeguards.</p>
 <h2>7. How long we keep it</h2>
 <table>
 <thead><tr><th>Data</th><th>How long</th></tr></thead>
@@ -110,6 +122,7 @@
 <tr><td>Usage stats</td><td>Up to 12 months</td></tr>
 <tr><td>Crash reports</td><td>Up to 90 days</td></tr>
 <tr><td>Purchase records (RevenueCat)</td><td>While you have Premium, then up to 3 years after your last purchase or renewal, unless the law requires us to keep them longer</td></tr>
+<tr><td>Water buddy</td><td>Codes 24 hours; cheers until collected, 7 days at most; everything else until you turn it off or about 60 days after you last use it; the helper's message list 48 hours</td></tr>
 <tr><td>Support emails</td><td>Up to 2 years after our last message</td></tr>
 <tr><td>Email list</td><td>Until you unsubscribe or we close the list</td></tr>
 <tr><td>Tester sign-up details</td><td>Deleted within 60 days after launch</td></tr>
@@ -121,6 +134,7 @@
 <ul>
 <li>Usage stats and crash reports: turn them on or off in Settings &gt; Data &amp; privacy.</li>
 <li>Approximate location and Real weather: turn them off in Settings &gt; Look &amp; feel, or remove the location permission in Android's settings for Cobito. The app then stops reading your location, deletes the saved one and any saved forecast, and uses your time zone instead.</li>
+<li>Water buddy: turn it off in Water buddy to delete your buddy data from our server at once. Delete all data does the same.</li>
 <li>Delete everything on your phone: Settings &gt; Data &amp; privacy &gt; Delete all data. Uninstalling the app also removes it, apart from backup files you exported and Android's backup.</li>
 <li>Ask us about the data our service providers hold: email <a href="mailto:figlamp.studio@gmail.com">figlamp.studio@gmail.com</a> with your Support ID (you'll find it in Settings &gt; Data &amp; privacy). The "Ask us to delete data we hold" option there writes the email for you, with your Support ID and the purchase service's ID already filled in. We can send you a copy, correct it, delete it, or stop using it. For purchase records, your Google Play order number (it starts with "GPA.") also works.</li>
 <li>We answer within 30 days. Because we don't know who you are, we may not be able to find anything without your Support ID or order number. Usage stats and crash reports also expire on their own (section 7).</li>
@@ -130,7 +144,7 @@
 <li>Do Not Track: we don't track you across other apps or websites, so there's nothing for a Do Not Track signal to switch off.</li>
 </ul>
 <h2>9. Children</h2>
-<p>Cobito is meant for people aged 13 and over. It isn't directed to children under 13, and we don't knowingly collect personal information from them. If you believe a child under 13 has sent us personal information, for example by email, contact us and we'll delete it.</p>
+<p>Cobito is meant for people aged 13 and over. It isn't directed to children under 13, and we don't knowingly collect personal information from them. Water buddy is off when Google Play tells the app that the user is under 18. Most teens aren't identified that way, so Water buddy is built to be safe for them too: there's no search or discovery, no typed messages or names between users, only one daily status and a fixed set of stickers, unpairing takes one tap, and buddy messages are off by default. If you believe a child under 13 has sent us personal information, for example by email, contact us and we'll delete it.</p>
 <h2>10. Security</h2>
 <p>Everything the app sends travels encrypted (HTTPS). We collect as little as we can and limit who can access it. On your phone, Android keeps the app's data separate from other apps; a screen lock protects it further. No system is perfectly secure. If a breach affects your personal information, we'll tell you and the authorities when the law requires it.</p>
 <h2>11. Changes to this policy</h2>
